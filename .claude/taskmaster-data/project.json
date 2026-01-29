@@ -1,0 +1,91 @@
+{
+  "project": {
+    "name": "手搖飲行銷助手",
+    "description": "AI 驅動的手搖飲店行銷內容生成與發佈系統",
+    "version": "0.1.0",
+    "status": "planning",
+    "created_at": "2026-01-29T16:51:00Z",
+    "updated_at": "2026-01-29T16:51:00Z"
+  },
+  "seven_questions": {
+    "q1_core_problem": {
+      "question": "核心問題定義",
+      "answer": "手搖飲店家缺乏專業行銷人員，產出文案/圖片耗時；文案需結合天氣、節日、熱門趨勢；降低營運成本（追蹤原物料推銷低成本飲料）"
+    },
+    "q2_core_features": {
+      "question": "核心功能範圍",
+      "answer": "AI產生結合天氣、節日、熱門趨勢的文案和圖片 → 人工審核 → 自動發佈到IG；追蹤各飲品原物料成本，推薦低成本單品"
+    },
+    "q3_tech_preferences": {
+      "question": "技術偏好和約束",
+      "answer": "React前端 + Flask後端 + PostgreSQL + MinIO + NanoBanana(圖片) + LangChain(文案/RAG) + 本地Docker"
+    },
+    "q4_user_experience": {
+      "question": "用戶體驗期望",
+      "answer": "飲料店店長和店員，簡單易用的Web介面"
+    },
+    "q5_scale_performance": {
+      "question": "規模和性能要求",
+      "answer": "多租戶SaaS，支援前10大熱門手搖飲品牌各分店 + 新品牌店家"
+    },
+    "q6_timeline_resources": {
+      "question": "時程和資源限制",
+      "answer": "MVP先行，六週時程"
+    },
+    "q7_success_criteria": {
+      "question": "成功標準定義",
+      "answer": "流程通順，文案及圖片產出品質穩定"
+    }
+  },
+  "tech_stack": {
+    "frontend": ["React"],
+    "backend": ["Flask", "Python"],
+    "database": ["PostgreSQL"],
+    "storage": ["MinIO"],
+    "ai": ["LangChain", "NanoBanana"],
+    "deployment": ["Docker", "Docker Compose"]
+  },
+  "github": {
+    "create_new": true,
+    "repo_name": "手搖飲行銷助手"
+  },
+  "documents": {
+    "prd": "docs/01_PRD.md",
+    "architecture": "docs/02_Architecture.md",
+    "ux_design": "docs/03_UX_Design.md",
+    "wbs": "docs/04_WBS.md",
+    "api_spec": "docs/05_API_Spec.md"
+  },
+  "milestones": [
+    {
+      "id": "M1",
+      "name": "專案啟動",
+      "target_date": "2026-02-04",
+      "status": "in_progress"
+    },
+    {
+      "id": "M2",
+      "name": "認證完成",
+      "target_date": "2026-02-11",
+      "status": "pending"
+    },
+    {
+      "id": "M3",
+      "name": "內容生成",
+      "target_date": "2026-02-18",
+      "status": "pending"
+    },
+    {
+      "id": "M4",
+      "name": "IG發佈",
+      "target_date": "2026-03-04",
+      "status": "pending"
+    },
+    {
+      "id": "M5",
+      "name": "MVP交付",
+      "target_date": "2026-03-12",
+      "status": "pending"
+    }
+  ]
+}
